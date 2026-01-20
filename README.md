@@ -8,9 +8,9 @@ A lightweight Task Manager API built with Spring Boot 3 and SQLite.
 - **Swagger UI** for easy API testing.
 
 ## How to Run
-1. Clone the repo: `git clone <your-repo-url>`
+1. Clone the repo: `git clone https://github.com/atishay27/springBoot-todo.git`
 2. Open in IntelliJ IDEA.
-3. Run the `DemoApplication.java` file.
+3. Run the `TodoApplication.java` file.
 4. Access the API Documentation at: `http://localhost:8080/swagger-ui/index.html`
 
 ## API Endpoints
